@@ -1,4 +1,4 @@
-A rodentrc file can be created globally or per project/directly level. Local settings overwrites global settings.
+A rodentrc file can be created globally or per project/directly level. Local settings overwrites global settings. Each time you go into your project, you automatically use the settings related to this project. This allows you to create simple workflow with a level of flexibility.
 
 ## Variables
 
