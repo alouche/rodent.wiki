@@ -3,10 +3,6 @@ To setup a cross-compilation environment is extremely easy.
 ### List the existing Golang releases:
 
 > $ rodent install -l
-> Available versions:
->  go1.3beta1
->  go1.3beta2
->  go1.2.2
 
 ### Install Go1.2.2 with freebsd_amd64 support
 
