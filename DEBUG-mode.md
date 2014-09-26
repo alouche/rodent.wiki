@@ -1,4 +1,4 @@
 ```bash
-# Enabled debug mode
+# Enable debug mode
 export RODENT_DEBUG=true
 ```
