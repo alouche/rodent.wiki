@@ -1,1 +1,4 @@
-To enable debug mode, simple set RODENT_DEBUG=true
+```bash
+# Enabled debug mode
+export RODENT_DEBUG=true
+```
